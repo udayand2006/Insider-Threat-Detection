@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+logs/
+data/
+models/*
+!models/ueba_isolation_forest.pkl
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
